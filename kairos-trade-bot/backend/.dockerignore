@@ -1,0 +1,11 @@
+**/__pycache__/
+**/*.pyc
+**/.pytest*
+.pytest*
+data/
+tests/
+scripts/
+supabase/
+supabase_schema.sql
+.env
+.env.example

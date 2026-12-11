@@ -1,0 +1,10 @@
+ccxt>=4.4
+pandas>=2.0
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.8
+cryptography>=43.0
